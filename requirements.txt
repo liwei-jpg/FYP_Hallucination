@@ -1,0 +1,27 @@
+# Python dependencies for the Hallucination Detection Framework
+# Install with:  pip install -r requirements.txt
+#
+# NOTE ON GPU: the line below installs the CPU build of PyTorch.
+# For a CUDA 12.1 GPU (as used in this project), install torch from the PyTorch index instead:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+
+# Core ML / data
+torch==2.5.1
+transformers==5.0.0
+accelerate==1.12.0
+scikit-learn==1.7.2
+numpy==2.2.6
+pandas==2.3.3
+
+# Dataset construction (RAG) & embeddings
+faiss-cpu==1.13.2
+sentence-transformers==5.2.1
+pypdf==6.6.2
+
+# Chatbot UI & plotting
+streamlit==1.53.1
+matplotlib==3.10.8
+
+# Cross-model API evaluation
+google-genai==2.10.0
+groq==1.5.0
