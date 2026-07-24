@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Large files
+*.bin
+*.pt
+*.pth
+*.npy
+*.pkl
+
+# Data (optional)
+data/*.csv
+
+# OS
+.DS_Store

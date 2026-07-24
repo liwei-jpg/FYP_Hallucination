@@ -1,0 +1,12 @@
+Testing Results
+====================
+Total rows: 1322
+Train size: 925
+Test size: 397
+
+Accuracy: 96.47%
+ROC-AUC: 0.992158
+
+Confusion Matrix:
+[[188  11]
+ [  3 195]]
